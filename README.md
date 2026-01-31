@@ -9,7 +9,12 @@ Integración nativa de wallets blockchain en juegos de Unity usando Openfort SDK
 ## 🎥 Video Tutorial
 
 Este repositorio acompaña el video tutorial de CodaLabs:
-**[Openfort Unity SDK: Wallets Blockchain en Juegos Sin Webviews](https://youtube.com/@CodaLabs)**
+
+<a href="https://www.youtube.com/watch?v=5Mn07VPx9wQ">
+  <img src="https://img.youtube.com/vi/5Mn07VPx9wQ/maxresdefault.jpg" alt="Openfort Unity SDK Tutorial" width="600">
+</a>
+
+▶️ **[Ver en YouTube: Openfort Unity SDK - Wallets Blockchain en Juegos](https://www.youtube.com/watch?v=5Mn07VPx9wQ)**
 
 ## ✨ Características
 
